@@ -3,7 +3,7 @@ import Section from "@/components/ui/Section";
 
 const clients = [
   { name: "Junk It Out", url: "https://junkitout.in", domain: "junkitout.in" },
-  { name: "Karnataka Press", url: "https://karnatakapress.com", domain: "karnatakapress.com" },
+  { name: "Karnataka Press", url: "https://karnataka.press/", domain: "karnataka.press" },
   { name: "Chaitanya Shree Academy", url: "https://chaitanyashree.in", domain: "chaitanyashree.in" },
   { name: "Khaki Academy", url: "https://khakiacademy.in", domain: "khakiacademy.in" },
 ];

@@ -432,7 +432,7 @@ export const clientsMenu: MegaMenu = {
         },
         {
           label: "Karnataka Press",
-          href: "https://karnatakapress.com",
+          href: "https://karnataka.press/",
           description: "Visit the Karnataka Press website.",
           external: true,
           image: "/images/image.png",
